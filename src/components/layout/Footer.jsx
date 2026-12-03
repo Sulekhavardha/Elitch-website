@@ -196,7 +196,7 @@ export default function Footer() {
 
         {/* ── Bottom bar ── */}
         <div className="pt-8 border-t border-slate-100 dark:border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-xs text-slate-400 dark:text-slate-500">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-center gap-2 sm:gap-x-6 sm:gap-y-2 text-xs text-slate-400 dark:text-slate-500 text-center sm:text-left">
             <p>&copy; 2026 Elicit Research &amp; Insights Inc. All Rights Reserved.</p>
             <div className="flex items-center gap-4">
               <Link to="/privacy-policy" className="hover:text-slate-700 dark:hover:text-slate-300" style={{ transition: 'color 0.15s ease' }}>Privacy</Link>
@@ -205,6 +205,15 @@ export default function Footer() {
               <span aria-hidden="true">·</span>
               <Link to="/contact" className="hover:text-slate-700 dark:hover:text-slate-300" style={{ transition: 'color 0.15s ease' }}>Contact</Link>
             </div>
+            <a
+              href="https://web.vardha.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-slate-600 dark:text-slate-300 underline decoration-pink-500/70 dark:decoration-pink-400/70 underline-offset-4 hover:text-pink-600 dark:hover:text-pink-400 hover:decoration-pink-600 dark:hover:decoration-pink-400"
+              style={{ transition: 'color 0.15s ease, text-decoration-color 0.15s ease' }}
+            >
+              Designed and Developed by Vardha Links
+            </a>
           </div>
 
           <div className="flex items-center gap-4">
