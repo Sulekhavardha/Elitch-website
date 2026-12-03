@@ -292,34 +292,6 @@ export const PANEL_REGIONS = [
   }
 ];
 
-export const METHODOLOGY_STEPS = [
-  {
-    step: "01",
-    name: "Architectural Scoping",
-    desc: "Rigorous definition of core research hypotheses, sample parameters, feasibility thresholds, and statistical power metrics."
-  },
-  {
-    step: "02",
-    name: "Precision Instrument Engineering",
-    desc: "Mobile-first survey programming with embedded behavioral traps, attention checks, dynamic logic, and randomized stimulus testing."
-  },
-  {
-    step: "03",
-    name: "Algorithmic Quota & Sampling",
-    desc: "Dynamic quota balancing across demographic, geographic, and behavioral cells utilizing multi-source panel deduplication."
-  },
-  {
-    step: "04",
-    name: "Triple-Layer Data Scrubbing",
-    desc: "Automated machine learning filtration detecting speeders, straight-liners, open-end gibberish, and cross-panel duplicate IPs."
-  },
-  {
-    step: "05",
-    name: "Executive Synthesis & Telemetry",
-    desc: "Delivery of clean SPSS/CSV feeds, interactive Tableau/PowerBI dashboards, and board-ready executive strategy presentations."
-  }
-];
-
 export const LEADERSHIP_TEAM = [
   {
     name: "Senior Leadership Team",
@@ -341,45 +313,6 @@ export const LEADERSHIP_TEAM = [
     note: "Overseeing proprietary sampling infrastructure, anti-fraud AI engines, and SOC-2 / GDPR compliance protocols.",
     isCorporateGroup: true,
     image: ABOUT_IMAGES.securityCommittee
-  }
-];
-
-export const CAREER_OPENINGS = [
-  {
-    id: "lead-survey-programmer",
-    title: "Lead Quantitative Survey Programmer",
-    department: "Survey Engineering",
-    location: "New York / Remote",
-    type: "Full-Time",
-    experience: "4-7 years",
-    desc: "Architect complex multi-country quantitative studies on Decipher/Confirmit, implementing custom JavaScript widgets and API integrations."
-  },
-  {
-    id: "senior-research-manager",
-    title: "Senior Research Manager - B2B Technology",
-    department: "Insights & Strategy",
-    location: "London / Hybrid",
-    type: "Full-Time",
-    experience: "5-8 years",
-    desc: "Lead strategic research delivery for Fortune 100 enterprise clients, translating complex empirical datasets into C-suite recommendations."
-  },
-  {
-    id: "data-scientist-fraud",
-    title: "Data Scientist (Sampling & Anti-Fraud Algorithms)",
-    department: "Data Platform",
-    location: "Bengaluru / Hybrid",
-    type: "Full-Time",
-    experience: "3-6 years",
-    desc: "Build real-time machine learning models to detect synthetic respondents, bot nets, and unauthentic behavior across our 5M+ panel network."
-  },
-  {
-    id: "global-panel-operations",
-    title: "Global Panel Community Manager",
-    department: "Community Operations",
-    location: "Singapore / Remote",
-    type: "Full-Time",
-    experience: "3-5 years",
-    desc: "Oversee panelist engagement, retention campaigns, and incentive logistics across our 45+ international market panels."
   }
 ];
 
