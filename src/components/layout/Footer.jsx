@@ -209,10 +209,13 @@ export default function Footer() {
               href="https://web.vardha.live"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-medium text-slate-600 dark:text-slate-300 underline decoration-pink-500/70 dark:decoration-pink-400/70 underline-offset-4 hover:text-pink-600 dark:hover:text-pink-400 hover:decoration-pink-600 dark:hover:decoration-pink-400"
+              className="font-medium text-slate-600 dark:text-slate-300 underline decoration-pink-500/80 dark:decoration-pink-400/80 underline-offset-4 hover:text-pink-600 dark:hover:text-pink-400 hover:decoration-pink-600 dark:hover:decoration-pink-400"
               style={{ transition: 'color 0.15s ease, text-decoration-color 0.15s ease' }}
             >
-              Designed and Developed by Vardha Links
+              Designed and Developed by{' '}
+              <span className="font-bold text-pink-600 dark:text-pink-400">
+                Vardha Technologies
+              </span>
             </a>
           </div>
 
